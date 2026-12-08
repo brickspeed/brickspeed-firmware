@@ -1,1 +1,10 @@
-{}
+{
+  "car": {
+    "version": "5.19.0",
+    "file": "car-5.19.0.bin",
+    "sha256": "28b95e1cd0603c80eae66db843694d39744d9dd98c6a0e531bf348dbe598df77",
+    "size": 1084368,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car-5.19.0.bin",
+    "sig": "cbc775b7dc73e8c98faa1d5053574b5d2476603cc7fe4678c929b38cccc64c69523a6b934189b4486475173c12465947f8294579f77779d9e0479ab937fe4dc2"
+  }
+}
