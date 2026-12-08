@@ -1,0 +1,34 @@
+{
+  "car": {
+    "version": "5.19.0",
+    "file": "car-5.19.0.bin",
+    "sha256": "28b95e1cd0603c80eae66db843694d39744d9dd98c6a0e531bf348dbe598df77",
+    "size": 1084368,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/car-5.19.0.bin",
+    "sig": "7c8b476f618503e45336bb456a7dc2b4bd236a5d006bf44a0e5d581e3b5b2cf4edcb6763ded754e20a96adeea4d708f0d974b58d0385251048a9f672f169d0f7"
+  },
+  "phonepad": {
+    "version": "3.70.1",
+    "file": "phonepad-3.70.1.bin",
+    "sha256": "b57721dcfeb47a61e019cf4bb56147a0dd4e0f251d4d75a073ed7bbb076cd712",
+    "size": 1586896,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.70.1.bin",
+    "sig": "eb129e3511dec3e96da84dbb2d81ea08343e5722019aca9e529caa5a8b7fc6552222110ae5add5b53cffc96b66cfef40cc537d8b380a00e8dbbc9e60fb0b25f6"
+  },
+  "car2": {
+    "version": "6.0.0",
+    "file": "car2-6.0.0.bin",
+    "sha256": "014e3bd60f8fce5be242222b19bdedd197e5d4b0552df0f3529e2ed31429fcda",
+    "size": 1117296,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/car2-6.0.0.bin",
+    "sig": "1601395e175ac0e2d864682e1198ee869e435678fc580daa1513ad34eb0577287b79f55ab9367cac31e6a499d4975ea5deb0fc79727a7abb252769117ca90c37"
+  },
+  "station": {
+    "version": "0.42.0",
+    "file": "station-0.42.0.bin",
+    "sha256": "da4326f324a5c9756e9d4ef4a90389e15f218dc2e907a1bf9b035c5a60b01220",
+    "size": 1332640,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/station-0.42.0.bin",
+    "sig": "f7dd170d85d04ed60d31683e64379cb856f5b7ed46045eb3a0eab7e91c60b34d4911e57952f95e7e8c8eadfda076cea603e597dbf65dcf7ee65067cfe66626a4"
+  }
+}
