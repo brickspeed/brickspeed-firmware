@@ -6,5 +6,13 @@
     "size": 1084368,
     "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car-5.19.0.bin",
     "sig": "cbc775b7dc73e8c98faa1d5053574b5d2476603cc7fe4678c929b38cccc64c69523a6b934189b4486475173c12465947f8294579f77779d9e0479ab937fe4dc2"
+  },
+  "phonepad": {
+    "version": "3.70.0",
+    "file": "phonepad-3.70.0.bin",
+    "sha256": "c0e88dff1bbba61f07dd2a0a3a12e825a9d4f86b19912ec5db964452d6c2f8f7",
+    "size": 1583760,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/phonepad-3.70.0.bin",
+    "sig": "9421f8b66ac12a0940c26ce9bc07b259a09ea128d3f63ea2b7e72ae53c1aefe91f329ad30a78b48bfa1fbb6325f86dd81ad5f9fe200d0e532f99f9cc61bc0add"
   }
 }
