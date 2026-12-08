@@ -22,5 +22,13 @@
     "size": 1117296,
     "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car2-6.0.0.bin",
     "sig": "132e199e2851814cc61397f22f17b153bafdc239bfe08a413f9a30f9fbb55be9aaccae283983c16d86ffe8bb74e2d8842b453c4e5a53311b7a15cd1e80273fdf"
+  },
+  "station": {
+    "version": "0.42.0",
+    "file": "station-0.42.0.bin",
+    "sha256": "da4326f324a5c9756e9d4ef4a90389e15f218dc2e907a1bf9b035c5a60b01220",
+    "size": 1332640,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/station-0.42.0.bin",
+    "sig": "227a79650a76a5424be7d5b509abbc7bdf096db89c79ada5e8be24a5a538142f94f03a67bb4c2d46ebe6ab1004eaba4724f5f82be4e11a5197473ae6ca657429"
   }
 }
