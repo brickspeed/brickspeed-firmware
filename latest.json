@@ -1,11 +1,11 @@
 {
   "car": {
-    "version": "5.19.0",
-    "file": "car-5.19.0.bin",
-    "sha256": "28b95e1cd0603c80eae66db843694d39744d9dd98c6a0e531bf348dbe598df77",
-    "size": 1084368,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car-5.19.0.bin",
-    "sig": "cbc775b7dc73e8c98faa1d5053574b5d2476603cc7fe4678c929b38cccc64c69523a6b934189b4486475173c12465947f8294579f77779d9e0479ab937fe4dc2"
+    "version": "5.19.1",
+    "file": "car-5.19.1.bin",
+    "sha256": "a477633f1d9e6dcb62a60142680d508696b51de6388f87f171da9fbf8c158b7d",
+    "size": 1092560,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car-5.19.1.bin",
+    "sig": "7be7d2880fa07516080fc364204e9dc0dc6baeb357071eb6d1f83e5bb84a74c4ec9d46312d7943b1a7bedd3ecac3b8a1da0d8f80c079580cbc16cbc15cb7def0"
   },
   "phonepad": {
     "version": "3.70.0",
