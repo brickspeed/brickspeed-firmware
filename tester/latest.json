@@ -8,12 +8,12 @@
     "sig": "2cd9369f72289fa80ae179894cb2fd3399e1fd6e72ef8b22391b0409875fbc5d1fab9d0cce98e406552fac12e09a2254f1171fc0899c7bb10564ce2ba69889ea"
   },
   "phonepad": {
-    "version": "3.75.3",
-    "file": "phonepad-3.75.3.bin",
-    "sha256": "ec7b501af4e1d5951b1319ca6226ae5d263f34d58e58c9c87c887246399947da",
-    "size": 1609840,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.75.3.bin",
-    "sig": "30378c195e002f749ffbe4472eacafd5dc858d274fc6fdad6af9ce77a4dc001baece37ae138c6104a2409881c0f0ac77ca7856c658e462006787ba6765cc9f0b"
+    "version": "3.76.0",
+    "file": "phonepad-3.76.0.bin",
+    "sha256": "1f74410819d6dcbc58c58fabfd5ef50b7b8a444ad7afd33c3c59ed1b89b1a37b",
+    "size": 1613056,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.76.0.bin",
+    "sig": "d7945e5c0806f232c36a28fb856ac1ff34b9418fc4d89f55ab91c39fb12bc43f053d8d58bfd31129424be3e7cf63d2d7299be0859a6ef5a73f010994734048bc"
   },
   "car2": {
     "version": "6.0.1",
