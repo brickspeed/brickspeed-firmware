@@ -24,11 +24,11 @@
     "sig": "46301307502dbf1f8549334a19dcebb173106c26fddd0c935dfaaa44c3bc94bb312f200210857089daca970ad487da8598d42730a4e6018f2e207e402a4a4828"
   },
   "station": {
-    "version": "0.47.0",
-    "file": "station-0.47.0.bin",
-    "sha256": "81e30bebcf7998dc8c3210b98d5fa7059df1702c59a2864decd2a93116824556",
-    "size": 1395920,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/station-0.47.0.bin",
-    "sig": "8f8153bd78713d67ced109f75043421b3ad07c0102f2ee73a0a156858d7e49ccee6ce7ffe793c37614714c1f6e21d988bc0014751642e1ac51e7a20815885d0d"
+    "version": "0.47.1",
+    "file": "station-0.47.1.bin",
+    "sha256": "cbd98e18fc50cb66804ccbb63f81280a15fd3c29eeb18ac31e614ad6aa5608a4",
+    "size": 1399344,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/station-0.47.1.bin",
+    "sig": "de343824be2b67eb0921d8f37e78599ccb65d98b2d1dbe54015452a7eb73f623b9c9fabfaaa0f2a35ffc77b474fec63fc6c46a15383e096011b932899132f8b1"
   }
 }
