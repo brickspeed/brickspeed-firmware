@@ -16,12 +16,12 @@
     "sig": "911b8242177e85efcc1eddaf36170b03fe36457edfc759ff45ed3a1e0c50a19e521ab511d7a2465eccb7922cc7b4d983a02efe9e734061fe48960d2b9322f4e1"
   },
   "car2": {
-    "version": "6.0.0",
-    "file": "car2-6.0.0.bin",
-    "sha256": "014e3bd60f8fce5be242222b19bdedd197e5d4b0552df0f3529e2ed31429fcda",
-    "size": 1117296,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car2-6.0.0.bin",
-    "sig": "132e199e2851814cc61397f22f17b153bafdc239bfe08a413f9a30f9fbb55be9aaccae283983c16d86ffe8bb74e2d8842b453c4e5a53311b7a15cd1e80273fdf"
+    "version": "6.0.1",
+    "file": "car2-6.0.1.bin",
+    "sha256": "5cf572f5fbe2c1605a16acc27cf05f536fbb69a4722f05aaf9257f8a6c6c43e9",
+    "size": 1122304,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/car2-6.0.1.bin",
+    "sig": "46301307502dbf1f8549334a19dcebb173106c26fddd0c935dfaaa44c3bc94bb312f200210857089daca970ad487da8598d42730a4e6018f2e207e402a4a4828"
   },
   "station": {
     "version": "0.42.0",
