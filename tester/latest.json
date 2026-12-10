@@ -8,12 +8,12 @@
     "sig": "2cd9369f72289fa80ae179894cb2fd3399e1fd6e72ef8b22391b0409875fbc5d1fab9d0cce98e406552fac12e09a2254f1171fc0899c7bb10564ce2ba69889ea"
   },
   "phonepad": {
-    "version": "3.85.0",
-    "file": "phonepad-3.85.0.bin",
-    "sha256": "cac4c33ee0dc2f781372e4e3b0c4124f2467c8aa6b53a8eb5ce430bcfe8f4871",
-    "size": 1634912,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.85.0.bin",
-    "sig": "39755fc0594ac4e79b355397b13a340e49b8feeb7817344ed23969941c324f37eb1af84a417984a9623cc450e910033bc206d4a5db98ed0a6be97ef8728ee80a"
+    "version": "3.86.0",
+    "file": "phonepad-3.86.0.bin",
+    "sha256": "642174ab6f6aafcd473dfe65908b05d875bc254fdcfadb5a2d591e9fbabbd79c",
+    "size": 1635024,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.86.0.bin",
+    "sig": "b49a01844a2d0e4c55eb2daf4617555344325a553be92b21cd28f8d20662bb0b2aefc9a916b7416764570e4c91d9ebf686682f928c6f28543aaa64ef28c382b4"
   },
   "car2": {
     "version": "6.0.1",
@@ -24,11 +24,11 @@
     "sig": "aa610742529257f0963a4fb0fea8c7592b021c8bcdbee1f8e2a7035408fd6172ea4ec864efc3976caa668790dbd7eff1ceac3d5bbab0a7801f4453dab7b26194"
   },
   "station": {
-    "version": "0.48.0",
-    "file": "station-0.48.0.bin",
-    "sha256": "a5125a5c5750309b3c86cb723efbb93741d5d576282f831c488cf94f173d8220",
-    "size": 1401600,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/station-0.48.0.bin",
-    "sig": "4d4111a6c966f0b93120c1a95f4c8b4c49d8d2b8b1d5fb4fcb3417b94dfef7da37eb2e06683b84215842ffc463e446959e5576f6594cc34647fdc3f63c65e441"
+    "version": "0.49.0",
+    "file": "station-0.49.0.bin",
+    "sha256": "1523c5a2df233bee83414ace1e09f156f1731d8e00fbad6e3a36b3e6affdd3f2",
+    "size": 1404208,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/station-0.49.0.bin",
+    "sig": "267fa5fab648a9aa52f831901df4a7210a43a72d7d44f482c1297bd50a582a598acd1a23e5dada1cc166ac9ddb8327c915f450d44faa8032501e16bb305fa2bd"
   }
 }
