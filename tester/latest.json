@@ -8,12 +8,13 @@
     "sig": "2cd9369f72289fa80ae179894cb2fd3399e1fd6e72ef8b22391b0409875fbc5d1fab9d0cce98e406552fac12e09a2254f1171fc0899c7bb10564ce2ba69889ea"
   },
   "phonepad": {
-    "version": "3.88.1",
-    "file": "phonepad-3.88.1.bin",
-    "sha256": "8c9cd18dce93a535d172ab373e05abc4450d3df037ec7585373dab6e4cb9ed26",
-    "size": 1637824,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.88.1.bin",
-    "sig": "4b010208cf9425672644edde7055d668a2cd43f1288d0b505041b346724abddbc69db0976abd6b25c2d88ac649dab96c4c31d529a3f9b914c529fe147c0664bf"
+    "version": "3.89.0",
+    "file": "phonepad-3.89.0.bin",
+    "sha256": "a65cceb94ad490689071d908a8e420dbd99b50e793a0a055a430ca398c74bb53",
+    "size": 1640320,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.89.0.bin",
+    "sig": "3e0a8819f96fa3c945f5346af866a8b491debf2bc09ef89232226122dd07edd42a883c0a5385979271e16b8359f5624e90d678d1d8ccf47e66a3fab1c42c5fd3",
+    "notes": "Pad starts its own Wi-Fi first, Check for updates only checks and downloads nothing, you pick the pad or car update yourself, tap i to see what is new"
   },
   "car2": {
     "version": "6.0.1",
