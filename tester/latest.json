@@ -9,13 +9,13 @@
     "notes": "any pad drives any free car nearby, never two pads on one car: car 5.20.0 / car2 6.1.0 drop the fixed owner pad (a car is free when nobody drives it, locked to "
   },
   "phonepad": {
-    "version": "3.91.1",
-    "file": "phonepad-3.91.1.bin",
-    "sha256": "e60d8a8127b0de605047035b35b3678784ed6185b93698c79afef43bec066d08",
-    "size": 1643072,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.91.1.bin",
-    "sig": "b6f750f0b0d2c8d04192c592c2df66e130e0dd66cf9bb6ed7e51fdc7b09570134d85ab87eede396dbc2ceeca23fc2ea2037e10a86a567c812fc169bd79d10fe5",
-    "notes": "sideways mode looks exactly like landscape (sizes and screen-size rules follow the game's own width and height)"
+    "version": "3.91.2",
+    "file": "phonepad-3.91.2.bin",
+    "sha256": "7df6e6785aea3b38b5d7224c6ede3e3b4cee73f496ea84ceedc01b338e3cf5e3",
+    "size": 1643360,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.91.2.bin",
+    "sig": "71ed291f9e4508e8857cb5ad1de2554039e63d9ceedaa9f33b0ca5a058e4ee47c169d572d251e7aa53188fd3d6a36c2dc704c899a05e7cf9ef3f59a503df23f5",
+    "notes": "tilt steering on Beginner / Intermediate: tilt further for full lock (still reachable), shaky hands smoothed out, small calm zone in the middle"
   },
   "car2": {
     "version": "6.1.0",
