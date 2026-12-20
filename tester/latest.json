@@ -1,28 +1,30 @@
 {
   "car": {
-    "version": "5.19.1",
-    "file": "car-5.19.1.bin",
-    "sha256": "a477633f1d9e6dcb62a60142680d508696b51de6388f87f171da9fbf8c158b7d",
-    "size": 1092560,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/car-5.19.1.bin",
-    "sig": "2cd9369f72289fa80ae179894cb2fd3399e1fd6e72ef8b22391b0409875fbc5d1fab9d0cce98e406552fac12e09a2254f1171fc0899c7bb10564ce2ba69889ea"
+    "version": "5.20.0",
+    "file": "car-5.20.0.bin",
+    "sha256": "b0fc5357812c2150c834e2f3fb6e241cd0a1bac3016f16d50d2d84090da4e770",
+    "size": 1092112,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/car-5.20.0.bin",
+    "sig": "f6d33f49710cdeee68d4fbeea9d83365718a621028cd8410dedd2b1ea3f35b66b5eb54d06ccc2d6acbfb608a1c07377d3ee3a497e1dcab92de6765017cc075b2",
+    "notes": "any pad drives any free car nearby, never two pads on one car: car 5.20.0 / car2 6.1.0 drop the fixed owner pad (a car is free when nobody drives it, locked to "
   },
   "phonepad": {
-    "version": "3.89.1",
-    "file": "phonepad-3.89.1.bin",
-    "sha256": "4e9f3ac0052afdeb03943e4c2d0dfe7d28f3974b4afdf124d76306183aa086ca",
-    "size": 1640576,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.89.1.bin",
-    "sig": "d8b905a33314433fa7f29dcf44631c9f07576d71899ff4225a4090e9941d4bef0ceda2c6ea1b71625254432f4e1e5dc8dad39e3fb0396ad89f899a961ec3756e",
-    "notes": "station race fixes: driving controls always show in a station race, READY in the old ready window joins the station, READY waits for your car and says so, you g"
+    "version": "3.90.0",
+    "file": "phonepad-3.90.0.bin",
+    "sha256": "21c89d3abac306254936c1b253853ef965e60a0fbe6f59cd9850a6bb8c146792",
+    "size": 1640592,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.90.0.bin",
+    "sig": "902e410539f957931c4fc460619c227e83b7bccce22c129088b472238d93ce02267af989001a898e3d06bfb1410d5d60ed84c64035eb6406a01e67a3806e8aad",
+    "notes": "any pad drives any free car nearby, never two pads on one car: car 5.20.0 / car2 6.1.0 drop the fixed owner pad (a car is free when nobody drives it, locked to "
   },
   "car2": {
-    "version": "6.0.1",
-    "file": "car2-6.0.1.bin",
-    "sha256": "5cf572f5fbe2c1605a16acc27cf05f536fbb69a4722f05aaf9257f8a6c6c43e9",
-    "size": 1122304,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/car2-6.0.1.bin",
-    "sig": "aa610742529257f0963a4fb0fea8c7592b021c8bcdbee1f8e2a7035408fd6172ea4ec864efc3976caa668790dbd7eff1ceac3d5bbab0a7801f4453dab7b26194"
+    "version": "6.1.0",
+    "file": "car2-6.1.0.bin",
+    "sha256": "948ae277e1c8a7a988ed50eba16030bcf8036ed6ece54d3be7e3adcfa167cbe1",
+    "size": 1121840,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/car2-6.1.0.bin",
+    "sig": "819453314e00aff6a98e6bb8becc04a237cd9b7b693dd6d8ba27755daf58ccbaef35bd1929de300506e2a0e2a8cbb7b20b73ba778179b1b0324593cd8015b583",
+    "notes": "any pad drives any free car nearby, never two pads on one car: car 5.20.0 / car2 6.1.0 drop the fixed owner pad (a car is free when nobody drives it, locked to "
   },
   "station": {
     "version": "0.53.0",
