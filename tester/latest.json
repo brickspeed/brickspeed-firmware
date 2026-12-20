@@ -8,13 +8,13 @@
     "sig": "2cd9369f72289fa80ae179894cb2fd3399e1fd6e72ef8b22391b0409875fbc5d1fab9d0cce98e406552fac12e09a2254f1171fc0899c7bb10564ce2ba69889ea"
   },
   "phonepad": {
-    "version": "3.89.0",
-    "file": "phonepad-3.89.0.bin",
-    "sha256": "a65cceb94ad490689071d908a8e420dbd99b50e793a0a055a430ca398c74bb53",
-    "size": 1640320,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.89.0.bin",
-    "sig": "3e0a8819f96fa3c945f5346af866a8b491debf2bc09ef89232226122dd07edd42a883c0a5385979271e16b8359f5624e90d678d1d8ccf47e66a3fab1c42c5fd3",
-    "notes": "Pad starts its own Wi-Fi first, Check for updates only checks and downloads nothing, you pick the pad or car update yourself, tap i to see what is new"
+    "version": "3.89.1",
+    "file": "phonepad-3.89.1.bin",
+    "sha256": "4e9f3ac0052afdeb03943e4c2d0dfe7d28f3974b4afdf124d76306183aa086ca",
+    "size": 1640576,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.89.1.bin",
+    "sig": "d8b905a33314433fa7f29dcf44631c9f07576d71899ff4225a4090e9941d4bef0ceda2c6ea1b71625254432f4e1e5dc8dad39e3fb0396ad89f899a961ec3756e",
+    "notes": "station race fixes: driving controls always show in a station race, READY in the old ready window joins the station, READY waits for your car and says so, you g"
   },
   "car2": {
     "version": "6.0.1",
