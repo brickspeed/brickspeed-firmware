@@ -9,13 +9,13 @@
     "notes": "any pad drives any free car nearby, never two pads on one car: car 5.20.0 / car2 6.1.0 drop the fixed owner pad (a car is free when nobody drives it, locked to "
   },
   "phonepad": {
-    "version": "3.90.0",
-    "file": "phonepad-3.90.0.bin",
-    "sha256": "21c89d3abac306254936c1b253853ef965e60a0fbe6f59cd9850a6bb8c146792",
-    "size": 1640592,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.90.0.bin",
-    "sig": "902e410539f957931c4fc460619c227e83b7bccce22c129088b472238d93ce02267af989001a898e3d06bfb1410d5d60ed84c64035eb6406a01e67a3806e8aad",
-    "notes": "any pad drives any free car nearby, never two pads on one car: car 5.20.0 / car2 6.1.0 drop the fixed owner pad (a car is free when nobody drives it, locked to "
+    "version": "3.91.0",
+    "file": "phonepad-3.91.0.bin",
+    "sha256": "1b59545aeb9ab30747c0be27ecf5dc7ae0d7b5c09f72409c90915f031b0a1ddb",
+    "size": 1642304,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/phonepad-3.91.0.bin",
+    "sig": "969307173e96e3b40ed42b49fc43b73e58d1c9c75dcf05eb92ee9aabc6246955fc08e44c8cd7d97069cd80279d0ef287c6e5ee7e4a965f2f63f72d47dcffcc28",
+    "notes": "driver level BEGINNER / INTERMEDIATE / PRO (PRO = as before), and with the phone upright or rotation lock on the whole game is drawn sideways instead of 'turn y"
   },
   "car2": {
     "version": "6.1.0",
