@@ -25,12 +25,12 @@
     "sig": "46301307502dbf1f8549334a19dcebb173106c26fddd0c935dfaaa44c3bc94bb312f200210857089daca970ad487da8598d42730a4e6018f2e207e402a4a4828"
   },
   "station": {
-    "version": "0.52.0",
-    "file": "station-0.52.0.bin",
-    "sha256": "af7925382979621ab33f0ac78934006c4194f1c163635a2af602f4f95177ee98",
-    "size": 1407744,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/station-0.52.0.bin",
-    "sig": "426767ee41bcf67ccec8d2c37d82b693c5f0465d3961bc88690386c79413131da3a5489c932a23ca4f321ce6ce5dd68649a7af7d2f3386df23b78cdfa0d3cafb",
-    "notes": "RAGE and TEST ABILITIES no longer jump back to the menu after the 5 s countdown (cars keep answering during the pick, a car with its pad connected counts), and"
+    "version": "0.53.0",
+    "file": "station-0.53.0.bin",
+    "sha256": "680469de8f8a3fa1265f46b2c1090a236ab4c30d1b55c54124ac89e69fc33b72",
+    "size": 1413792,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/station-0.53.0.bin",
+    "sig": "031006305f7ab4c5442b2276355b64a7b0d70534ef59d544b942bf0c69e4c051fd7652d6ed2ae53d47f98b47ef54de4e71fa7113d599537bbdcb80f60087444e",
+    "notes": "Settings > Finish line: set up the lap line on your own track (1 car on, it finds it by itself, far side green, near side red, saves the level) then a live test"
   }
 }
