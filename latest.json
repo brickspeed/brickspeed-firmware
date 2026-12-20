@@ -8,12 +8,13 @@
     "sig": "7be7d2880fa07516080fc364204e9dc0dc6baeb357071eb6d1f83e5bb84a74c4ec9d46312d7943b1a7bedd3ecac3b8a1da0d8f80c079580cbc16cbc15cb7def0"
   },
   "phonepad": {
-    "version": "3.86.0",
-    "file": "phonepad-3.86.0.bin",
-    "sha256": "642174ab6f6aafcd473dfe65908b05d875bc254fdcfadb5a2d591e9fbabbd79c",
-    "size": 1635024,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/phonepad-3.86.0.bin",
-    "sig": "b13b2ea58998f265450700ed86d13f8080a93eb359ebfa00f6f67c29eb174c05f5e11fdfd54849ef38990c92b2e427cca2f3eb2f62b1b964917787f88a70f55c"
+    "version": "3.89.1",
+    "file": "phonepad-3.89.1.bin",
+    "sha256": "4e9f3ac0052afdeb03943e4c2d0dfe7d28f3974b4afdf124d76306183aa086ca",
+    "size": 1640576,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/phonepad-3.89.1.bin",
+    "sig": "f84aa3eacc33b09c5d396a5550498202efc36df61c1dd362068b4142be49fca63a30ec8fb28d1ae4389a28029682cfbad48bc3573b1a5276e49e6fe904e46da1",
+    "notes": "station race fixes: driving controls always show in a station race, READY in the old ready window joins the station, READY waits for your car and says so, you g"
   },
   "car2": {
     "version": "6.0.1",
