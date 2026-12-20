@@ -25,11 +25,12 @@
     "sig": "aa610742529257f0963a4fb0fea8c7592b021c8bcdbee1f8e2a7035408fd6172ea4ec864efc3976caa668790dbd7eff1ceac3d5bbab0a7801f4453dab7b26194"
   },
   "station": {
-    "version": "0.51.0",
-    "file": "station-0.51.0.bin",
-    "sha256": "bb86e1f7e50b1cb204c4f86b9f821ee401b6bfe578ec817934be60f293158011",
-    "size": 1407088,
-    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/station-0.51.0.bin",
-    "sig": "aeee228878741e1b2c962994b39f2b76078dbd950a53cce4071ce40dea8424bfdf225a291582b6918ea5f759eee35a3ad38e071dc109403d78c9193b78978f2f"
+    "version": "0.52.0",
+    "file": "station-0.52.0.bin",
+    "sha256": "af7925382979621ab33f0ac78934006c4194f1c163635a2af602f4f95177ee98",
+    "size": 1407744,
+    "url": "https://raw.githubusercontent.com/brickspeed/brickspeed-firmware/main/tester/station-0.52.0.bin",
+    "sig": "dc27b24d574c3258b809b029680d301287355982c368e033d56ca1d93e34684f0543efb73d3d404545efa9befc387ab892cb6e348c971282b23f2c1c4882badd",
+    "notes": "RAGE and TEST ABILITIES no longer jump back to the menu after the 5 s countdown (cars keep answering during the pick, a car with its pad connected counts), and "
   }
 }
